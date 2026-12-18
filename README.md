@@ -42,11 +42,11 @@ I work at the boundary of **experiment and theory**. Spectroscopists measure rot
 
 ### Recently pushed
 <!-- pushed starts -->
-**[Research](https://github.com/Nathan-W123/Research)** - 2026-12-17
+**[Quantize](https://github.com/Nathan-W123/Quantize)** - 2026-12-18
 
-**[Quantize](https://github.com/Nathan-W123/Quantize)** - 2026-12-17
+**[Research](https://github.com/Nathan-W123/Research)** - 2026-12-18
 
-**[Galaxy-Collision-Sim](https://github.com/Nathan-W123/Galaxy-Collision-Sim)** - 2026-12-15
+**[Galaxy-Collision-Sim](https://github.com/Nathan-W123/Galaxy-Collision-Sim)** - 2026-12-17
 
 **[Website](https://github.com/Nathan-W123/Website)** - 2026-12-13
 
@@ -58,7 +58,7 @@ I work at the boundary of **experiment and theory**. Spectroscopists measure rot
 
 <sub>
 <!-- updated starts -->
-Updated automatically on 2026-12-17.
+Updated automatically on 2026-12-18.
 <!-- updated ends -->
 &mdash; <a href="https://github.com/Nathan-W123/Nathan-W123/blob/main/.github/workflows/build-readme.yml">how this works</a>.
 </sub>
