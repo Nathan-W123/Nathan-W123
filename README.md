@@ -42,9 +42,9 @@ I work at the boundary of **experiment and theory**. Spectroscopists measure rot
 
 ### Recently pushed
 <!-- pushed starts -->
-**[Quantize](https://github.com/Nathan-W123/Quantize)** - 2026-12-18
-
 **[Research](https://github.com/Nathan-W123/Research)** - 2026-12-18
+
+**[Quantize](https://github.com/Nathan-W123/Quantize)** - 2026-12-18
 
 **[Galaxy-Collision-Sim](https://github.com/Nathan-W123/Galaxy-Collision-Sim)** - 2026-12-17
 
