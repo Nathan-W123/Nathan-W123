@@ -42,9 +42,9 @@ I work at the boundary of **experiment and theory**. Spectroscopists measure rot
 
 ### Recently pushed
 <!-- pushed starts -->
-**[Quantize](https://github.com/Nathan-W123/Quantize)** - 2026-12-25
+**[Quantize](https://github.com/Nathan-W123/Quantize)** - 2026-12-26
 
-**[LinkedIn-posts](https://github.com/Nathan-W123/LinkedIn-posts)** - 2026-12-25
+**[LinkedIn-posts](https://github.com/Nathan-W123/LinkedIn-posts)** - 2026-12-26
 
 **[Aero](https://github.com/Nathan-W123/Aero)** - 2026-12-25
 
@@ -58,7 +58,7 @@ I work at the boundary of **experiment and theory**. Spectroscopists measure rot
 
 <sub>
 <!-- updated starts -->
-Updated automatically on 2026-12-25.
+Updated automatically on 2026-12-26.
 <!-- updated ends -->
 &mdash; <a href="https://github.com/Nathan-W123/Nathan-W123/blob/main/.github/workflows/build-readme.yml">how this works</a>.
 </sub>
